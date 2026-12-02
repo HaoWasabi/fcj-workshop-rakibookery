@@ -26,8 +26,8 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Achievements:
 
-- Completed API and UI implementation according to Task BE-001 requirements in Sprint 2.
-- Gained a clear understanding of the deployment process and AWS resource configuration related to the task.
-- Tested successfully and verified that the system operates in accordance with the Acceptance Criteria.
-- Completed the deployment guide documentation and recorded issues arising during implementation.
-- Ready to move on to subsequent Sprint tasks after completing BE-001.
+- Completed Task BE-001: Promo CRUD APIs, Admin Promotion Management UI, and User promo code input UI all implemented and tested.
+- Integrated the promotion API into the PHP frontend; confirmed that promo codes apply correctly to order totals.
+- Reviewed and fixed security vulnerabilities identified during the sprint.
+- Configured branch protection rules (required reviews) on the main branch to enforce code review before merging.
+- Finalised Sprint 2 documentation and recorded issues and decisions made during the development process.

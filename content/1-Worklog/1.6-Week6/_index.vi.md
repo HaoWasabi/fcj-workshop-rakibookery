@@ -35,9 +35,9 @@ pre: " <b> 1.6. </b> "
 
 ### Kết quả đạt được tuần 6:
 
-- Hoàn thành triển khai và cấu hình Task AWS-007 theo yêu cầu của Sprint 3.
-- Hoàn thành kiểm thử Task QA-002 theo yêu cầu của Sprint 3.
-- Hiểu rõ quy trình triển khai và cấu hình tài nguyên AWS liên quan đến task.
-- Kiểm thử thành công và xác nhận tài nguyên hoạt động theo đúng Acceptance Criteria.
-- Hoàn thiện tài liệu hướng dẫn triển khai và ghi nhận các vấn đề phát sinh trong quá trình thực hiện.
-- Sẵn sàng chuyển sang các nhiệm vụ tiếp theo của Sprint sau khi hoàn thành AWS-007, QA-002.
+- Hoàn thành Task AWS-007: CloudFront distribution được cấu hình đầy đủ cache behavior (JS: 24h, HTML: 1h), HTTPS/SSL, OAI cho S3 origin và nén dữ liệu (gzip, brotli).
+- Đo hiệu năng CDN từ Singapore và xác nhận tỷ lệ cache hit vượt 80%.
+- Hoàn thành kiểm thử end-to-end Task QA-002: tất cả luồng chính (đăng ký, đăng nhập, duyệt sản phẩm, giỏ hàng, thanh toán qua PayPal Sandbox, quản lý đơn hàng) đều pass, không có link hỏng hay lỗi 404.
+- Phát hiện và ghi nhận các trường hợp lỗi ngoài rìa - sản phẩm chưa có ảnh và một trường hợp ảnh không tải được - để xử lý tiếp.
+- Xác nhận giao diện hiển thị đúng trên thiết bị di động.
+- Hoàn thiện tài liệu triển khai Sprint 3 và ghi nhận toàn bộ vấn đề phát sinh trong quá trình kiểm thử.

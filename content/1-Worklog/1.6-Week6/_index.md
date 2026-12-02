@@ -35,9 +35,9 @@ pre: " <b> 1.6. </b> "
 
 ### Week 6 Achievements:
 
-- Completed implementation and configuration of Task AWS-007 according to Sprint 3 requirements.
-- Completed testing for Task QA-002 according to Sprint 3 requirements.
-- Gained a clear understanding of the deployment process and AWS resource configuration related to the task.
-- Tested successfully and verified that resources operate in accordance with the Acceptance Criteria.
-- Completed the deployment guide documentation and recorded issues arising during implementation.
-- Ready to move on to subsequent Sprint tasks after completing AWS-007 and QA-002.
+- Completed Task AWS-007: CloudFront distributions configured with cache behaviors (JS: 24 h, HTML: 1 h), HTTPS/SSL enabled, OAI set up for S3 origin, and compression (gzip, brotli) active.
+- Measured CDN performance from Singapore and confirmed cache hit rate exceeded 80%.
+- Completed Task QA-002 end-to-end testing: all critical user flows (registration, login, browsing, cart, payment via PayPal Sandbox, order management) passed without broken links or 404 errors.
+- Identified and documented edge-case failures - missing product images and one image load error - for follow-up investigation.
+- Confirmed mobile responsiveness across tested viewports.
+- Finalised Sprint 3 deployment documentation and recorded all issues and observations from the testing session.

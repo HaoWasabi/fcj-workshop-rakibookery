@@ -22,7 +22,6 @@ pre: " <b> 1.1. </b> "
 | 3 | - Check AWS IAM and account balance <br> - Verify AWS Budgets and billing alarm setup | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsfcaj.com> |
 | 4 | - Review core AWS services: IAM, EC2, S3, and the Cloud Computing model | 15/06/2026 | 15/06/2026 | <https://cloudjourney.awsfcaj.com> |
 | 5 | - Learn about CloudThinker <br> - Practice using CloudThinker to analyse the project infrastructure and source code | 16/06/2026 | 16/06/2026 | <https://docs.cloudthinker.io/guide/approvals/overview> |
-| 6 | - Hold a meeting to decide the project topic <br> - Confirm the Bookery project topic | 17/10/2026 | 17/10/2026 | <https://cloudjourney.awsfcaj.com> |
 
 ### Week 1 Achievements:
 

@@ -26,8 +26,8 @@ pre: " <b> 1.5. </b> "
 
 ### Kết quả đạt được tuần 5:
 
-- Hoàn thành triển khai API và Giao diện  theo yêu cầu của Task BE-001 Sprint 2.
-- Hiểu rõ quy trình triển khai và cấu hình tài nguyên AWS liên quan đến task.
-- Kiểm thử thành công và xác nhận hệ thống hoạt động theo đúng Acceptance Criteria.
-- Hoàn thiện tài liệu hướng dẫn triển khai và ghi nhận các vấn đề phát sinh trong quá trình thực hiện.
-- Sẵn sàng chuyển sang các nhiệm vụ tiếp theo của Sprint sau khi hoàn thành BE-001.
+- Hoàn thành Task BE-001: API CRUD Promo, giao diện Quản lý khuyến mãi Admin và giao diện nhập mã khuyến mãi phía User đều được triển khai và kiểm thử thành công.
+- Tích hợp API khuyến mãi vào PHP frontend; xác nhận mã khuyến mãi áp dụng đúng vào tổng tiền đơn hàng.
+- Rà soát và sửa các lỗ hổng bảo mật phát hiện trong quá trình sprint.
+- Cấu hình branch protection rules (yêu cầu review) trên nhánh main để đảm bảo quy trình code review trước khi merge.
+- Hoàn thiện tài liệu Sprint 2 và ghi nhận các vấn đề, quyết định trong quá trình phát triển.

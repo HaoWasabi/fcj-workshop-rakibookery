@@ -22,7 +22,6 @@ pre: " <b> 1.1. </b> "
 | 3 | - Kiểm tra AWS IAM và số dư tài khoản <br> - Kiểm tra thiết lập AWS Budgets và billing alarm | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsfcaj.com> |
 | 4 | - Ôn tập các dịch vụ AWS cơ bản: IAM, EC2, S3 và mô hình Cloud Computing | 15/06/2026 | 15/06/2026 |<https://cloudjourney.awsfcaj.com> |
 | 5 | - Tìm hiểu về CloudThinker <br> - Thực hành triển khai CloudThinker trong việc phân tích hạ tầng và mã nguồn dự án| 16/06/2026 | 16/06/2026 | <https://docs.cloudthinker.io/guide/approvals/overview> |
-| 6 |  - Tổ chức cuộc họp xác định đề tài dự án <br> - Xác định đề tài Bookery | 17/10/2026 | 17/10/2026 |<https://cloudjourney.awsfcaj.com> |
 
 ### Kết quả đạt được tuần 1:
 
