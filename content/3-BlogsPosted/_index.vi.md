@@ -17,3 +17,7 @@ Bài viết trình bày cách Aurora PostgreSQL dùng DuckDB để đọc dữ l
 ### [Blog 3 - Boto3 và DynamoDB: Khi câu lệnh Scan "tưởng chừng đơn giản" trở thành cái bẫy kiến trúc](3.3-Blog3/)
 
 Bài viết hướng dẫn đọc đủ các trang DynamoDB bằng Boto3, xuất giá trị thập phân sang JSON và chọn giữa Scan, Query và Export to S3.
+
+###  [Blog 4 - IaC đã giúp mình vượt qua NỖI SỢ THAY ĐỔI](3.4-Blog4/)
+
+Bài blog này không đơn thuần chia sẻ về công nghệ, mà kể về sự trưởng thành trong tư duy của một người làm kỹ thuật. CloudFormation là công cụ, và cũng là chìa khóa giúp tác giả vượt qua nỗi sợ đổi mới của bản thân và từ bỏ thói quen cấu hình thủ công khi đối mặt với thử thách triển khai nhiều hạ tầng dự án.
