@@ -1,39 +1,24 @@
 ---
-title: "Internship Report"
+title: "Worklog"
 date: 2024-01-01
 weight: 1
 chapter: false
+pre: " <b> 1. </b> "
 ---
-    
-# Internship Report
+My internship spanned 8 weeks, from June 22, 2026, to August 15, 2026. Throughout this period, I learned about core AWS services while simultaneously applying that knowledge to build my project.
 
-### Student Information
-&emsp; **Full Name:** Truong Gia Hao
+**Week 1:** [Settling in, AWS basics and picking the idea](1.1-week1/)
 
-&emsp; **Phone Number:** 0898759914
+**Week 2:** [Exploring DevOps, CI/CD, and Docker](1.2-week2/)
 
-&emsp; **Email:** truonggiahao24@gmail.com
+**Week 3:** [Exploring ECS ​​and CloudWatch](1.3-week3/)
 
-&emsp; **University:** Saigon University
+**Week 4:** [Setting up ECR and Docker](1.4-week4/)
 
-&emsp; **Major:** Information Technology
+**Week 5:** [GitHub Actions CI/CD pipeline](1.5-week5/)
 
-&emsp; **Class:** DCT1225
+**Week 6:** [Setting up CloudFront and CDN](1.6-week6/)
 
-&emsp; **Internship Company:** Amazon Web Services Vietnam Company Limited
+**Week 7:** [Drafting workshop deployment documentation and studying Amazon Bedrock AgentCore](1.7-week7/)
 
-&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
-
-&emsp; **Internship Duration:** From 22/06/2026 to 15/08/2026
-
-![Hao's profile picture](/images/giahao_avatar.png)
-
-### Report Content
-
-1. [Worklog](1-Worklog/)
-2. [Proposal](2-Proposal/)
-3. [Blogs Posted](3-BlogsPosted/)
-4. [Events Participated](4-EventParticipated/)
-5. [Workshop](5-Workshop/)
-6. [Self-Evaluation](6-Self-evaluation/)
-7. [Sharing and Feedback](7-Feedback/)
+**Week 8:** [Finalizing the internship report and summary](1.8-week8/)

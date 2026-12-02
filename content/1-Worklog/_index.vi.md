@@ -1,40 +1,25 @@
 ---
-title: "Báo cáo thực tập"
+title: "Nhật ký công việc"
 date: 2024-01-01
 weight: 1
 chapter: false
+pre: " <b> 1. </b> "
 ---
 
-# Báo cáo thực tập
-### Thông tin sinh viên:
-&emsp; **Họ và tên:** Trương Gia Hào
+Kỳ thực tập của em kéo dài 8 tuần, từ 22/06/2026 đến 15/08/2026. Xuyên suốt 8 tuần, em vừa học các dịch vụ AWS nền tảng, vừa áp dụng trực tiếp vào việc xây dựng đồ án.
 
-&emsp; **Số điện thoại:** 0898759914
+**Tuần 1:** [Làm quen, kiến thức AWS cơ bản và chọn ý tưởng](1.1-week1/)
 
-&emsp; **Email:** truonggiahao24@gmail.com
+**Tuần 2:** [Tìm hiểu Devops, CI/CD, Docker](1.2-week2/)
 
-&emsp; **Trường:** Đại học Sài Gòn
+**Tuần 3:** [Tìm hiểu ECS, CloudWatch](1.3-week3/)
 
-&emsp; **Ngành:** Công nghệ thông tin
+**Tuần 4:** [Thiết lập ECR + Docker](1.4-week4/)
 
-&emsp; **Lớp:** DCT1225
+**Tuần 5:** [GitHub Actions CI/CD pipeline](1.5-week5/)
 
-&emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
+**Tuần 6:** [Thiết lập CloudFront + CDN](1.6-week6/)
 
-&emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
+**Tuần 7:** [Viết tài liệu triển khai workshop](1.7-week7/)
 
-&emsp; **Thời gian thực tập:** Từ ngày 22/06/2026 đến ngày 15/08/2026
-
-![Ảnh đại diện của Hào](/images/giahao_avatar.png)
-
-
-
-### Nội dung báo cáo
-
-1.  [Worklog](1-Worklog/)
-2.  [Proposal](2-Proposal/)
-3.  [Các bài blogs đã đăng](3-BlogsPosted/)
-4.  [Các events đã tham gia](4-EventParticipated/)
-5.  [Workshop](5-Workshop/)
-6.  [Tự đánh giá](6-Self-evaluation/)
-7.  [Chia sẻ, đóng góp ý kiến](7-Feedback/)
+**Tuần 8:** [Hoàn thành báo cáo thực tập và tổng kết](1.8-week8/)
