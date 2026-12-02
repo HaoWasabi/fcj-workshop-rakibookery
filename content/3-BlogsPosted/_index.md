@@ -17,3 +17,7 @@ This post shows how Aurora PostgreSQL uses DuckDB to read Parquet and Iceberg da
 ### [Blog 3 - Boto3 and DynamoDB: When the "Seemingly Simple" Scan Becomes an Architectural Trap](3.3-Blog3/)
 
 This post shows how to read all DynamoDB scan pages with Boto3, export decimal values to JSON, and choose between Scan, Query, and Export to S3.
+
+###  [Blog 4 - How IaC Helped Me Overcome My FEAR OF CHANGE](3.4-Blog4/)
+
+This blog post goes beyond a simple discussion of technology; it chronicles the evolution in the mindset of a technical professional. CloudFormation serves as both a tool and a key, enabling the author to overcome a personal fear of innovation and break away from the habit of manual configuration when faced with the challenge of deploying infrastructure across multiple projects.
