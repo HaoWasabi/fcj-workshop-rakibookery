@@ -6,25 +6,31 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Week 7 Objectives:
+### Week 7 Goals:
 
-Complete Task DOCS-001: Deploy documentation according to the Sprint 4 plan.
+Complete task AWS-008: Configure SNS to implement order status notifications.
+
+Complete task AWS-009: Configure Lambda functions for sending email notifications, image processing, and analytics/statistics.
+
+Complete task AWS-010: Configure CloudWatch Monitoring.
+
+Complete task AWS-011: Configure API Gateway for the Notification and AI Chatbot Lambda functions.
+
+Complete task DOCS-001: Deploy documentation according to the Sprint 4 plan.
 - Workshop Website
-- Internship Report
+  
+### Tasks to Implement During the Week:
 
-Study Amazon Bedrock AgentCore.
-
-### Tasks to be carried out this week:
-
-| No. | Task | Start Date | Completion Date | Reference Material |
+| No. | Task | Start Date | Completion Date | Reference Documents |
 | --- | --- | --- | --- | --- |
-| 1 | - Draft the Workshop Website based on the FCAJ Workshop Template | 03/08/2026 | 10/08/2026 | <https://github.com/thienluhoan/fcj-workshop-template> |
-| 2 | - Draft the internship report using the university-provided template | 03/08/2026 | 10/08/2026 | <https://fit.sgu.edu.vn/site/ke-hoach-va-cac-bieu-mau-thuc-hien-thuc-tap-tot-nghiep/> |
-| 3 | - Study Amazon Bedrock AgentCore | 07/08/2026 | 10/08/2026 | http://agentforge-hcmc-workshop-p371s08u.s3-website-ap-southeast-1.amazonaws.com/00-Overview/00-Dashboard-Overview.html |
+| 1 | - Initialize SNS Topic <br> - Configure group email subscriptions <br> - Initialize Lambda function connected to SNS|  23/11/2026 |23/11/2026 | |
+| 2 | - Initialize Lambda function for sending email notifications connected to SNS <br> - Initialize Lambda function for image processing connected to S3 <br> - Initialize Lambda function for chatbot connected to Bedrock and S3|  23/11/2026 |23/11/2026 | |
+| 3 | - Initialize CloudWatch Dashboard <br> - Set up CPU / 5xx / RDS Alarms <br> Set up Fargate & Lambda log groups |  24/11/2026 |24/11/2026 |  |
+| 4 | - Create HTTP/REST API Gateway <br> Configure Lambda and Bedrock integrations <br> Set up CORS and security <br> - Test invoking Lambda|  25/11/2026 |25/11/2026 |  |
+| 5 | - Draft Workshop Website based on the FCAJ Workshop Template | 23/11/2026 | 27/11/2026 | <https://github.com/thienluhoan/fcj-workshop-template> |
+| 6 | - Review and fix project bugs/issues| 23/11/2026 |27/11/2026 | |
 
 ### Week 7 Achievements:
-
-- Completed the Workshop Website based on the FCAJ Workshop Template.
-- Completed the internship report using the university-provided template.
-- Researched and practiced the basics of Amazon Bedrock AgentCore.
-- Understood several foundational components of AgentCore (Runtime, Gateway, Identity, Memory, Evaluations, Observability & Optimization).
+- Completed Tasks AWS008, AWS009, AWS010, and AWS011 according to Sprint 4 requirements
+- Gained a clear understanding of the deployment process and AWS resource configuration related to the tasks.
+- Completed Workshop Website based on the FCAJ Workshop Template
