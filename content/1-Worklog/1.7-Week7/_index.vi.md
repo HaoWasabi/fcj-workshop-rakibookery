@@ -8,16 +8,11 @@ pre: " <b> 1.7. </b> "
 
 ### Mục tiêu tuần 7:
 
-Hoàn thành nhiệm vụ AWS-008: Cấu hình SNS để triển khai thông báo trạng thái đơn hàng.
-
-Hoàn thành nhiệm vụ AWS-009: Cấu hình các  hàm Lambda function có chức năng Gửi thông báo email, xử lý ảnh và thống kê.
-
-Hoàn thành nhiệm vụ AWS-010: Cấu hình CloudWatch Monitoring.
-
-Hoàn thành nhiệm vụ AWS-011: Cấu hình API Gateway cho hàm lambda Thông báo, AI Chatbot
-
-Hoàn thành nhiệm vụ DOCS-001: Triển khai tài liệu theo kế hoạch của Sprint 4.
-- Workshop Website
+- Hoàn thành nhiệm vụ AWS-008: Cấu hình SNS để triển khai thông báo trạng thái đơn hàng.
+- Hoàn thành nhiệm vụ AWS-009: Cấu hình các  hàm Lambda function có chức năng Gửi thông báo email, xử lý ảnh và thống kê.
+- Hoàn thành nhiệm vụ AWS-010: Cấu hình CloudWatch Monitoring.
+- Hoàn thành nhiệm vụ AWS-011: Cấu hình API Gateway cho hàm lambda Thông báo, AI Chatbot
+- Hoàn thành nhiệm vụ DOCS-001: Triển khai tài liệu theo kế hoạch của Sprint 4.
   
 ### Các công việc cần triển khai trong tuần:
 

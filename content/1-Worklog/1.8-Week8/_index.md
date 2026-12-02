@@ -6,18 +6,17 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-Complete Task DOCS-001: Deploy documentation according to the Sprint 4 plan.
-- Workshop Website
-- Internship Report
+- Complete Task DOCS-001: Deploy documentation according to the Sprint 4 plan.
+- Review the project and fix any issues that arise
 
 ### Tasks to be carried out this week:
 
 | No. | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 1 | - Finalize the Workshop Website based on the FCAJ Workshop Template | 10/08/2026 | 15/08/2026 | <https://github.com/thienluhoan/fcj-workshop-template/> |
-| 2 | - Finalize the internship report using the university-provided template | 10/08/2026 | 15/08/2026 | <https://fit.sgu.edu.vn/site/ke-hoach-va-cac-bieu-mau-thuc-hien-thuc-tap-tot-nghiep/> |
+| 1 | - Finalize the Workshop Website based on the FCAJ Workshop Template | 30/11/2026 | 04/12/2026 | <https://github.com/thienluhoan/fcj-workshop-template/> |
+| 2 | - Review the project and fix any issues that arise | 30/11/2026 | 04/12/2026 | |
 
 ### Week 8 Achievements:
 
 - Completed the Workshop Website based on the FCAJ Workshop Template.
-- Completed the internship report using the university-provided template.
+- Review the project and fix any issues that arise

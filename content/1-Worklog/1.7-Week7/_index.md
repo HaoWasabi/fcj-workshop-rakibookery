@@ -8,16 +8,11 @@ pre: " <b> 1.7. </b> "
 
 ### Week 7 Goals:
 
-Complete task AWS-008: Configure SNS to implement order status notifications.
-
-Complete task AWS-009: Configure Lambda functions for sending email notifications, image processing, and analytics/statistics.
-
-Complete task AWS-010: Configure CloudWatch Monitoring.
-
-Complete task AWS-011: Configure API Gateway for the Notification and AI Chatbot Lambda functions.
-
-Complete task DOCS-001: Deploy documentation according to the Sprint 4 plan.
-- Workshop Website
+- Complete task AWS-008: Configure SNS to implement order status notifications.
+- Complete task AWS-009: Configure Lambda functions for sending email notifications, image processing, and analytics/statistics.
+- Complete task AWS-010: Configure CloudWatch Monitoring.
+- Complete task AWS-011: Configure API Gateway for the Notification and AI Chatbot Lambda functions.
+- Complete task DOCS-001: Deploy documentation according to the Sprint 4 plan.
   
 ### Tasks to Implement During the Week:
 

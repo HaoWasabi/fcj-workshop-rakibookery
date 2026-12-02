@@ -5,7 +5,7 @@ weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
-My internship spanned 8 weeks, from June 22, 2026, to August 15, 2026. Throughout this period, I learned about core AWS services while simultaneously applying that knowledge to build my project.
+My internship spanned 8 weeks, from October 12, 2026, to December 05, 2026. Throughout this period, I learned about core AWS services while simultaneously applying that knowledge to build my project.
 
 **Week 1:** [Settling in, AWS basics and picking the idea](1.1-week1/)
 
@@ -19,6 +19,6 @@ My internship spanned 8 weeks, from June 22, 2026, to August 15, 2026. Throughou
 
 **Week 6:** [Setting up CloudFront and CDN](1.6-week6/)
 
-**Week 7:** [Drafting workshop deployment documentation and studying Amazon Bedrock AgentCore](1.7-week7/)
+**Week 7:** [Setting up SNS, Lambda, CloudWatch, and API Gateway](1.7-week7/)
 
-**Week 8:** [Finalizing the internship report and summary](1.8-week8/)
+**Week 8:** [Drafting workshop deployment documentation and Fix bug](1.8-week8/)

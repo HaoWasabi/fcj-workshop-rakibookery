@@ -8,21 +8,21 @@ pre: " <b> 1.5. </b> "
 
 ### Mục tiêu tuần 5:
 
-Hoàn thành nhiệm vụ BE-001 : Hoàn thiện tính năng khuyến mãi theo yêu cầu kế hoạch của Sprint 2.
-- API CURD Promo Backend
-- Giao diện Quản lý khuyến mãi phía Admin
-- Giao diện chọn khuyến mãi phía User
-- Các bài kiểm thử (test) API và Frontend được thực thi và đạt yêu cầu
+- Hoàn thành nhiệm vụ BE-001 : Hoàn thiện tính năng khuyến mãi theo yêu cầu kế hoạch của Sprint 2.
+    - API CURD Promo Backend
+    - Giao diện Quản lý khuyến mãi phía Admin
+    - Giao diện chọn khuyến mãi phía User
+    - Các bài kiểm thử (test) API và Frontend được thực thi và đạt yêu cầu
 
 ### Các công việc cần triển khai trong tuần:
 
 | STT | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| 1 | - Tiếp nhận và phân tích yêu cầu của Sprint 2 <br> - Nghiên cứu Acceptance Criteria của BE-01 | 28/10/2026 | 28/07/2026 | |
-| 2 | - Khởi tạo các API CURD Promo  <br> - Rà soát sửa lỗi bảo mật hệ thống | 29/10/2026 | 29/10/2026 | |
-| 3 | - Khởi tạo giao diện Admin Quản lý Khuyến mãi </br> - Cập nhật giao diện User nhập mã khuyến mãi đơn hàng <br> - Tích hợp api vào Frontend | 30/10/2026 | 30/10/2026 | |
-| 4 | - Kiểm thử API và Frontend <br> - Thiết lập yêu cầu phê duyệt cho nhánh chính (main branch)| 31/10/2026 |30/10/2026 ||
-| 5 | - Hoàn thiện tài liệu triển khai <br> - Chuẩn bị cho Sprint 3 | 01/11/2026 | 01/11/2026   |
+| 1 | - Tiếp nhận và phân tích yêu cầu của Sprint 2 <br> - Nghiên cứu Acceptance Criteria của BE-01 | 09/11/2026 | 09/11/2026 | |
+| 2 | - Khởi tạo các API CURD Promo  <br> - Rà soát sửa lỗi bảo mật hệ thống | 10/11/2026 | 10/11/2026 | |
+| 3 | - Khởi tạo giao diện Admin Quản lý Khuyến mãi </br> - Cập nhật giao diện User nhập mã khuyến mãi đơn hàng <br> - Tích hợp api vào Frontend | 11/11/2026 | 11/11/2026 | |
+| 4 | - Kiểm thử API và Frontend <br> - Thiết lập yêu cầu phê duyệt cho nhánh chính (main branch)| 12/11/2026 |12/11/2026 ||
+| 5 | - Hoàn thiện tài liệu triển khai <br> - Chuẩn bị cho Sprint 3 | 13/11/2026 | 13/11/2026   |
 
 ### Kết quả đạt được tuần 5:
 
