@@ -33,7 +33,7 @@ Route 53 phân giải tên miền về CloudFront, nơi Web ACL của AWS WAF ki
 
 Bên cạnh đó là **IAM, CloudWatch, Internet Gateway và NAT Gateway** để xử lý access, monitoring và network
 
-![Sơ đồ kiến trúc AWS](/images/archnew.png)
+![Sơ đồ kiến trúc AWS](/images/3-BlogsPosted/archnew.png)
 
 Mình dùng sơ đồ này để học cách các dịch vụ phối hợp trong một hệ thống web. Mỗi tình huống giả định mình bỏ một thành phần và giữ nguyên cấu hình còn lại, trừ khi có nêu phương án thay thế.
 

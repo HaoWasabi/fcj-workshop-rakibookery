@@ -1,8 +1,9 @@
+---
 title: "Blog 4"
 date: 2026-10-30
 weight: 4
 chapter: false
-pre: " <b> 3.3. </b> "
+pre: " <b> 3.4. </b> "
 ---
 
 
@@ -34,7 +35,7 @@ Infrastructure as Code không chỉ thay đổi cách mình triển khai hạ t�
 
 #AWS #CloudFormation #InfrastructureAsCode #DevOps 
 
-![AWS Cloudfront Meme](/fcj-workshop-ridenow/images/3-BlogsPosted/3.3-Blog3/cloudformation_meme.jpg)
+![AWS Cloudfront Meme](/images/3-BlogsPosted/cloudformation_meme.jpg)
 
 ## Minh chứng
 

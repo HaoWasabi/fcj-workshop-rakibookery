@@ -22,7 +22,7 @@ Bước đầu mình sẽ gọi `scan()` với bộ lọc, rồi ghi kết quả
 
 Sơ đồ mô tả đường đi từ ứng dụng Python đến DynamoDB và từ kết quả trả về đến tệp xuất. Với mỗi yêu cầu `Scan`, DynamoDB đọc một trang dữ liệu trước, sau đó áp dụng `FilterExpression` rồi mới trả các item khớp điều kiện. [Tài liệu AWS về DynamoDB Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Scan.html)
 
-![Sơ đồ trích xuất dữ liệu từ DynamoDB](/images/aws_blog3.png)
+![Sơ đồ trích xuất dữ liệu từ DynamoDB](/images/3-BlogsPosted/aws_blog3.png)
 
 ---
 

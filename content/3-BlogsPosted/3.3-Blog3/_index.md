@@ -22,7 +22,7 @@ I would start with `scan()` and a filter, then write the results with `json.dump
 
 The diagram shows the path from a Python client to DynamoDB and back to the output file. The main detail is the order of a single `Scan` request. DynamoDB reads a page first and then applies `FilterExpression` before returning matching items. [AWS guide to DynamoDB Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Scan.html)
 
-![DynamoDB data extraction architecture](/images/aws_blog3.png)
+![DynamoDB data extraction architecture](/images/3-BlogsPosted/aws_blog3.png)
 
 ---
 

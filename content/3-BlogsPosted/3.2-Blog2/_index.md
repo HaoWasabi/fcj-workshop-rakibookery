@@ -41,7 +41,7 @@ The six scenarios below use a retail example to look at the trade-offs.
 
 Let's contrast the two architectural paradigms:
 
-![Architecture Diagram](/images/AuroraPostgreeSQLwithDuckDB.png)
+![Architecture Diagram](/images/3-BlogsPosted/AuroraPostgreeSQLwithDuckDB.png)
 
 ### Pattern A: Traditional ETL & Data Duplication
 

@@ -33,7 +33,7 @@ Route 53 resolves the domain to CloudFront, where the AWS WAF web ACL checks vie
 
 In addition, **IAM, CloudWatch, Internet Gateway, and NAT Gateway** are used to handle access control, observability, and network connectivity.
 
-![Architecture Diagram](/images/archnew.png)
+![Architecture Diagram](/images/3-BlogsPosted/archnew.png)
 
 I use this as a **production-oriented architecture** for learning: it is designed to represent a system that can handle real traffic, improve availability, and apply multiple layers of security instead of simply placing as many AWS services as possible on one diagram.
 

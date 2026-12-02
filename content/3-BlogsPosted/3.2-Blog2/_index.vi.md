@@ -40,7 +40,7 @@ Sáu tình huống dưới đây dùng ví dụ bán lẻ để phân tích nh�
 
 Hãy so sánh hai mô hình kiến trúc:
 
-![Sơ đồ kiến trúc](/images/AuroraPostgreeSQLwithDuckDB.png)
+![Sơ đồ kiến trúc](/images/3-BlogsPosted/AuroraPostgreeSQLwithDuckDB.png)
 
 ### Mô hình A: ETL truyền thống và sao chép dữ liệu
 
